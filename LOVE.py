@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python 3BT
 # -*- coding: utf-8 -*-
 """
 Main entry point for cross-platform Facebook tool.
@@ -695,3 +695,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
